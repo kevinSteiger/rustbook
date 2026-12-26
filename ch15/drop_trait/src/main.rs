@@ -19,5 +19,6 @@ fn main() {
     };
 
     println!("CustomSmartPointers created");
-
+    drop(c);
+    println!("CustomSmartPointer dropped before the end of main");
 }
