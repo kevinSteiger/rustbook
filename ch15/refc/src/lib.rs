@@ -57,6 +57,9 @@ mod tests {
 
     impl Messenger for MockMessenger {
         fn send(&self, message: &str){
+            //let mut one_borrow = self.sent_messages.borrow_mut();
+
+
             self.sent_messages.borrow_mut().push(String::from(message));
         }
     }
